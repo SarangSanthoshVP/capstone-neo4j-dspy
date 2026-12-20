@@ -1,0 +1,121 @@
+{
+  "synthesize.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "entity_name": "Alpha AI",
+        "sql_context": "[SQL ENGINE] Structured Financial Record — Alpha AI\nSector / Stage / HQ : Enterprise AI | Series B | San Francisco, CA (Founded 2022, 92 FTEs)\nValuation / Raised  : $420.0M post-money | $88.0M raised | 14.7x EV/ARR\nRevenue & Growth    : $28.5M ARR | 142.0% YoY growth | -14.0% net margin\nCash & Runway       : $480K/mo burn ($5.76M annualized burn) | 36 months runway\nRetention & Churn   : 134.0% NDR | 3.8% annual logo churn\nAudit & Compliance  : Status = Clean | Open compliance flags = 0\nFunding History     : Seed 2022 ($8.0M, lead: Greylock) -> Series A 2023 ($25.0M, lead: Sequoia Capital) -> Series B 2025 ($55.0M, lead: Sequoia Capital)\nSector Peer Avg (Enterprise AI, n=4): YoY Growth 123.2% | NDR 124.0% | Churn 5.4%",
+        "faiss_context": "[FAISS HYBRID ENGINE] BM25 + Dense + RRF (k=60) — Alpha AI (Top 5 chunks; 3 exact metadata match(es))\n1. [META_EXACT | dd_memo | sentiment=positive | 2026-09-14] Alpha AI — Q3 Customer Reference Checks — Alpha AI (RRF=0.0828, BM25=10.26, Dense=0.582)\n   \"Six enterprise CISOs praised Alpha AI's deterministic citation logs and rapid onboarding. Expansion seats doubled within nine months, and Microsoft executives described Alpha AI as a priority ecosystem acquisition candidate.\"\n2. [META_EXACT | press_release | sentiment=positive | 2026-08-12] Alpha AI — Alpha AI Closes Strategic Enterprise Rollout (RRF=0.0820, BM25=8.32, Dense=0.515)\n   \"Alpha AI expanded its regulated RAG platform across four Fortune 100 banks, reducing hallucination rates by 68% in audited compliance workflows while maintaining sub-300ms latency on private VPC deployments.\"\n3. [META_EXACT | incident_or_risk_note | sentiment=neutral | 2026-09-28] Alpha AI — Competitive Margin Watch (RRF=0.0801, BM25=4.66, Dense=0.444)\n   \"Pricing pressure from NeuralNet Labs forced a 7% renewal discount on one mid-market contract. Gross margin remains healthy at 76%, though GPU inference reservation renewals arrive in Q2 next year.\"\n4. [SEMANTIC_NEIGHBOR | incident_or_risk_note | sentiment=negative | 2026-10-02] MirageMetrics AI — Data Breach & IP Litigation (RRF=0.0318, BM25=8.56, Dense=0.456)\n   \"An unpatched tenant-isolation flaw exposed customer SQL schemas, prompting two lawsuits and an immediate enterprise sales halt.\"\n5. [SEMANTIC_NEIGHBOR | dd_memo | sentiment=negative | 2026-09-15] MirageMetrics AI — Forensic Revenue Quality Check — MirageMetrics AI (RRF=0.0308, BM25=4.67, Dense=0.469)\n   \"Customer verification interviews found 38% of reported ARR stems from related-party reseller agreements with generous refund clauses. Former employees cite manipulated benchmark demos.\"",
+        "graph_context": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable). Start Neo4j via `docker compose up -d neo4j` to restore graph traversal.",
+        "verdict": "INVEST",
+        "conviction_score": "82",
+        "key_financials_cited": "$28.5M ARR, 142% YoY growth, 134% NDR, 3.8% logo churn, 36 months runway, 14.7x EV/ARR.",
+        "qualitative_signals": "Deterministic citation logs and 68% reduction in hallucinations validated by Fortune 100 banks; 76% gross margins; potential acquisition interest from Microsoft.",
+        "graph_risk_or_edge": "[GRAPH_ERROR]",
+        "executive_rationale": "Alpha AI demonstrates exceptional financial health with growth and retention metrics significantly outperforming sector averages. The company's 134% NDR and low churn indicate strong product-market fit within the regulated enterprise AI space, specifically among high-value financial institutions. While the Neo4j graph data is unavailable, the qualitative signals from FAISS confirm technical superiority in RAG accuracy and a healthy 36-month runway. Despite minor pricing pressure from competitors, Alpha AI's capital efficiency and strategic positioning as an acquisition target justify a high-conviction investment.",
+        "reasoning": null
+      },
+      {
+        "augmented": true,
+        "entity_name": "NeuralNet Labs",
+        "sql_context": "[SQL ENGINE] Structured Financial Record — NeuralNet Labs\nSector / Stage / HQ : Enterprise AI | Series B | Seattle, WA (Founded 2022, 115 FTEs)\nValuation / Raised  : $310.0M post-money | $94.0M raised | 19.1x EV/ARR\nRevenue & Growth    : $16.2M ARR | 54.0% YoY growth | -68.0% net margin\nCash & Runway       : $1450K/mo burn ($17.40M annualized burn) | 11 months runway\nRetention & Churn   : 102.0% NDR | 12.4% annual logo churn\nAudit & Compliance  : Status = Qualified | Open compliance flags = 2\nFunding History     : Seed 2022 ($10.0M, lead: Meridian Growth Partners) -> Series A 2024 ($34.0M, lead: Lightspeed Venture Partners) -> Series B 2025 ($50.0M, lead: Lightspeed Venture Partners)\nSector Peer Avg (Enterprise AI, n=4): YoY Growth 145.2% | NDR 132.0% | Churn 3.2%",
+        "faiss_context": "[FAISS HYBRID ENGINE] BM25 + Dense + RRF (k=60) — NeuralNet Labs (Top 5 chunks; 3 exact metadata match(es))\n1. [META_EXACT | dd_memo | sentiment=negative | 2026-09-02] NeuralNet Labs — Compute Cost & Retention Review — NeuralNet Labs (RRF=0.0823, BM25=10.79, Dense=0.553)\n   \"Engineering diligence reveals NeuralNet Labs suffers from massive cloud compute overhead because it trains weights from scratch rather than distilling. Two VP-level departures slowed enterprise security certifications.\"\n2. [META_EXACT | incident_or_risk_note | sentiment=negative | 2026-10-01] NeuralNet Labs — Training Data Licensing Dispute (RRF=0.0823, BM25=7.57, Dense=0.685)\n   \"An industry consortium raised copyright objections over a scraped corpus used in NeuralNet Labs' v2 release. Outside counsel estimated 9 to 18 months to resolve potential indemnification exposure.\"\n3. [META_EXACT | press_release | sentiment=neutral | 2026-07-09] NeuralNet Labs — NeuralNet Labs Launches Foundation Model Suite (RRF=0.0823, BM25=9.16, Dense=0.579)\n   \"NeuralNet Labs unveiled its custom enterprise foundation model family, claiming benchmark parity with larger frontier models on legal summarization and internal search tasks.\"\n4. [SEMANTIC_NEIGHBOR | dd_memo | sentiment=negative | 2026-09-13] ApexQuant Labs — Governance & Whistleblower Alert — ApexQuant Labs (RRF=0.0305, BM25=6.31, Dense=0.460)\n   \"Despite impressive headline financials, diligence uncovered an anonymous whistleblower report alleging unauthorized reuse of licensed market-feed data to inflate backtest returns.\"\n5. [SEMANTIC_NEIGHBOR | incident_or_risk_note | sentiment=neutral | 2026-09-28] Alpha AI — Competitive Margin Watch (RRF=0.0303, BM25=4.83, Dense=0.469)\n   \"Pricing pressure from NeuralNet Labs forced a 7% renewal discount on one mid-market contract. Gross margin remains healthy at 76%, though GPU inference reservation renewals arrive in Q2 next year.\"",
+        "graph_context": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable). Start Neo4j via `docker compose up -d neo4j` to restore graph traversal.",
+        "verdict": "PASS",
+        "conviction_score": "32",
+        "key_financials_cited": "$16.2M ARR, 54.0% YoY growth, 102.0% NDR, 12.4% logo churn, 11 months runway, -68.0% net margin.",
+        "qualitative_signals": "High cloud compute overhead from training scratch weights; training data licensing dispute with 9-18 month resolution timeline; two VP-level departures slowing security certifications.",
+        "graph_risk_or_edge": "[GRAPH_ERROR]",
+        "executive_rationale": "NeuralNet Labs demonstrates significant fundamental weaknesses when compared to its Enterprise AI peers, specifically trailing in YoY growth (54% vs 145.2% peer average) and NDR (102% vs 132% peer average). The company's high burn rate and limited 11-month runway are exacerbated by inefficient compute costs and a negative 68% net margin. Furthermore, the qualitative risks regarding training data copyright disputes and executive turnover create substantial legal and operational uncertainty. Given the combination of underperformance relative to the sector and looming indemnification exposure, a follow-on investment is not recommended at this time.",
+        "reasoning": null
+      },
+      {
+        "augmented": true,
+        "entity_name": "LedgerPulse",
+        "sql_context": "[SQL ENGINE] Structured Financial Record — LedgerPulse\nSector / Stage / HQ : FinTech | Series A | New York, NY (Founded 2023, 48 FTEs)\nValuation / Raised  : $165.0M post-money | $31.0M raised | 14.5x EV/ARR\nRevenue & Growth    : $11.4M ARR | 168.0% YoY growth | -9.0% net margin\nCash & Runway       : $290K/mo burn ($3.48M annualized burn) | 31 months runway\nRetention & Churn   : 129.0% NDR | 4.1% annual logo churn\nAudit & Compliance  : Status = Clean | Open compliance flags = 0\nFunding History     : Seed 2023 ($6.0M, lead: Index Ventures) -> Series A 2025 ($25.0M, lead: Benchmark)\nSector Peer Avg (FinTech, n=4): YoY Growth 68.2% | NDR 106.5% | Churn 10.9%",
+        "faiss_context": "[FAISS HYBRID ENGINE] BM25 + Dense + RRF (k=60) — LedgerPulse (Top 5 chunks; 3 exact metadata match(es))\n1. [META_EXACT | dd_memo | sentiment=positive | 2026-09-05] LedgerPulse — CFO Buyer Interviews — LedgerPulse (RRF=0.0818, BM25=4.87, Dense=0.530)\n   \"Controllers report cutting month-end close times from nine days to thirty-six hours. Switching costs are exceptionally high once ERP ledgers and multi-currency bank rails are integrated.\"\n2. [META_EXACT | incident_or_risk_note | sentiment=neutral | 2026-09-21] LedgerPulse — Bank Sponsor Concentration (RRF=0.0811, BM25=3.79, Dense=0.462)\n   \"One sponsor bank currently clears 41% of transaction volume, though onboarding of a second regional bank partner is scheduled to complete in Q1.\"\n3. [META_EXACT | press_release | sentiment=positive | 2026-06-18] LedgerPulse — LedgerPulse Achieves SOC 2 Type II and PCI-DSS 4.0 (RRF=0.0808, BM25=6.06, Dense=0.409)\n   \"LedgerPulse completed independent PCI-DSS 4.0 and SOC 2 Type II certifications with zero exceptions, unlocking automated treasury reconciliation contracts for mid-market banks.\"\n4. [SEMANTIC_NEIGHBOR | incident_or_risk_note | sentiment=negative | 2026-10-02] MirageMetrics AI — Data Breach & IP Litigation (RRF=0.0320, BM25=7.01, Dense=0.432)\n   \"An unpatched tenant-isolation flaw exposed customer SQL schemas, prompting two lawsuits and an immediate enterprise sales halt.\"\n5. [SEMANTIC_NEIGHBOR | dd_memo | sentiment=negative | 2026-09-13] ApexQuant Labs — Governance & Whistleblower Alert — ApexQuant Labs (RRF=0.0304, BM25=3.53, Dense=0.451)\n   \"Despite impressive headline financials, diligence uncovered an anonymous whistleblower report alleging unauthorized reuse of licensed market-feed data to inflate backtest returns.\"",
+        "graph_context": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable). Start Neo4j via `docker compose up -d neo4j` to restore graph traversal.",
+        "verdict": "INVEST",
+        "conviction_score": "82",
+        "key_financials_cited": "$11.4M ARR, 168% YoY growth, 129% NDR, 4.1% logo churn, 31 months runway, 14.5x EV/ARR.",
+        "qualitative_signals": "Month-end close reduced from 9 days to 36 hours; high switching costs; SOC 2 Type II and PCI-DSS 4.0 certified; 41% bank sponsor concentration risk noted.",
+        "graph_risk_or_edge": "[GRAPH_ERROR]",
+        "executive_rationale": "LedgerPulse demonstrates exceptional financial performance for a Series A fintech, significantly outperforming sector averages in growth (168% vs 68.2%) and net dollar retention (129% vs 106.5%). Qualitative data confirms a strong product-market fit with high switching costs and significant operational efficiency gains for CFOs. While there is a noted concentration risk with a single sponsor bank clearing 41% of volume, the scheduled onboarding of a second partner in Q1 mitigates this concern. Despite the lack of graph data due to a system error, the combination of clean audit status, zero compliance flags, and backing from top-tier investors like Benchmark and Index Ventures supports a high-conviction investment.",
+        "reasoning": null
+      },
+      {
+        "augmented": true,
+        "entity_name": "ClearVault Pay",
+        "sql_context": "[SQL ENGINE] Structured Financial Record — ClearVault Pay\nSector / Stage / HQ : FinTech | Series A | Miami, FL (Founded 2022, 64 FTEs)\nValuation / Raised  : $120.0M post-money | $38.0M raised | 24.5x EV/ARR\nRevenue & Growth    : $4.9M ARR | 19.0% YoY growth | -82.0% net margin\nCash & Runway       : $760K/mo burn ($9.12M annualized burn) | 9 months runway\nRetention & Churn   : 89.0% NDR | 18.5% annual logo churn\nAudit & Compliance  : Status = Flagged | Open compliance flags = 3\nFunding History     : Seed 2022 ($8.0M, lead: Harborview Capital) -> Series A 2024 ($30.0M, lead: Harborview Capital)\nSector Peer Avg (FinTech, n=4): YoY Growth 105.5% | NDR 116.5% | Churn 7.3%",
+        "faiss_context": "[FAISS HYBRID ENGINE] BM25 + Dense + RRF (k=60) — ClearVault Pay (Top 5 chunks; 3 exact metadata match(es))\n1. [META_EXACT | dd_memo | sentiment=negative | 2026-08-30] ClearVault Pay — Merchant Churn & Unit Economics — ClearVault Pay (RRF=0.0825, BM25=11.26, Dense=0.642)\n   \"Cohort analysis shows elevated SMB churn after promotional zero-fee periods expire. Customer acquisition payback exceeds 34 months, well beyond sustainable B2B FinTech benchmarks.\"\n2. [META_EXACT | press_release | sentiment=neutral | 2026-04-22] ClearVault Pay — ClearVault Pay Targets Cross-Border SMBs (RRF=0.0823, BM25=12.17, Dense=0.479)\n   \"ClearVault Pay introduced instant FX settlement corridors across Latin America, promising lower spreads than legacy wire processors.\"\n3. [META_EXACT | incident_or_risk_note | sentiment=negative | 2026-09-19] ClearVault Pay — AML Monitoring Gap Notice (RRF=0.0818, BM25=7.01, Dense=0.494)\n   \"External auditors flagged incomplete transaction-monitoring alerts across two FX corridors, delaying state money-transmitter renewals and triggering remediation costs.\"\n4. [SEMANTIC_NEIGHBOR | incident_or_risk_note | sentiment=negative | 2026-10-02] MirageMetrics AI — Data Breach & IP Litigation (RRF=0.0306, BM25=7.01, Dense=0.344)\n   \"An unpatched tenant-isolation flaw exposed customer SQL schemas, prompting two lawsuits and an immediate enterprise sales halt.\"\n5. [SEMANTIC_NEIGHBOR | dd_memo | sentiment=negative | 2026-09-13] ApexQuant Labs — Governance & Whistleblower Alert — ApexQuant Labs (RRF=0.0296, BM25=3.53, Dense=0.353)\n   \"Despite impressive headline financials, diligence uncovered an anonymous whistleblower report alleging unauthorized reuse of licensed market-feed data to inflate backtest returns.\"",
+        "graph_context": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable). Start Neo4j via `docker compose up -d neo4j` to restore graph traversal.",
+        "verdict": "PASS",
+        "conviction_score": "22",
+        "key_financials_cited": "$4.9M ARR, 19.0% YoY growth, 89.0% NDR, 18.5% logo churn, 9 months runway, -82.0% net margin.",
+        "qualitative_signals": "Elevated SMB churn post-promotion, 34-month CAC payback, and AML monitoring gaps causing regulatory delays in FX corridors.",
+        "graph_risk_or_edge": "[GRAPH_ERROR]",
+        "executive_rationale": "ClearVault Pay presents a high-risk profile characterized by stagnant growth and deteriorating unit economics, with 19% YoY growth significantly trailing the 105.5% sector average. The company's 18.5% logo churn and 89% NDR indicate poor product-market fit, while a 34-month CAC payback period is unsustainable for a Series A fintech. Furthermore, the combination of three open compliance flags and a short 9-month runway creates an immediate liquidity and regulatory risk. Given the lack of graph data to provide counter-signals, the current financial and qualitative evidence warrants a pass.",
+        "reasoning": null
+      }
+    ],
+    "signature": {
+      "instructions": "Synthesize parallel retrieval outputs from SQLite (structured financials),\nFAISS Hybrid Search (qualitative memos & risks), and Neo4j (multi-hop graph\nrelationships) into one objective, institutional-grade venture investment verdict.\n\nRules:\n- Weigh all three engines together. Active litigation, whistleblower findings,\n  or severe compliance flags in FAISS or Neo4j can override strong SQL financials.\n- If any engine reports an error tag (e.g. [GRAPH_ERROR]), note the missing\n  source transparently instead of fabricating facts.\n- Never use promotional hype language (e.g., 'guaranteed', 'risk-free', 'no-brainer',\n  'slam dunk', 'to the moon', 'sure thing', 'buy now', 'miracle', 'magic').\n- Return verdict strictly as INVEST or PASS, and conviction_score as an integer 0-100\n  (INVEST must be >= 55; PASS must be <= 54).",
+      "fields": [
+        {
+          "prefix": "Entity Name:",
+          "description": "Canonical name of the startup being evaluated"
+        },
+        {
+          "prefix": "Sql Context:",
+          "description": "Structured financial metrics and funding history from SQLite"
+        },
+        {
+          "prefix": "Faiss Context:",
+          "description": "Qualitative press releases, DD memos, and risk notes from Hybrid FAISS+BM25+RRF"
+        },
+        {
+          "prefix": "Graph Context:",
+          "description": "Direct and 2-hop relationship paths (founders, investors, partners, competitors, litigation) from Neo4j"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "A short plan for solving the task."
+        },
+        {
+          "prefix": "Verdict:",
+          "description": "Strictly one token: INVEST or PASS"
+        },
+        {
+          "prefix": "Conviction Score:",
+          "description": "Integer from 0 to 100 ONLY (no % or text). INVEST >= 55, PASS <= 54."
+        },
+        {
+          "prefix": "Key Financials Cited:",
+          "description": "Concise exact numbers cited from SQL (ARR, growth, runway, NDR, churn, flags) or note [SQL_ERROR]."
+        },
+        {
+          "prefix": "Qualitative Signals:",
+          "description": "Concise synthesis of customer, moat, or risk signals from FAISS memos or note [FAISS_ERROR]."
+        },
+        {
+          "prefix": "Graph Risk Or Edge:",
+          "description": "Concise insight on founders, investors, partners, competitors, or litigation from Neo4j (or note [GRAPH_ERROR])."
+        },
+        {
+          "prefix": "Executive Rationale:",
+          "description": "Objective 3-5 sentence investment committee rationale naming the startup and integrating all available sources without hype words."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.5.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

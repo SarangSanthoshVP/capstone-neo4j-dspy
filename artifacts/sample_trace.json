@@ -1,0 +1,40 @@
+{
+  "entity": "Alpha AI",
+  "student_model": "gemini/gemini-3.5-flash-lite",
+  "teacher_model": "gemini/gemini-3-flash-preview",
+  "trainset_size": 22,
+  "max_bootstrapped_demos": 4,
+  "engine_status": {
+    "sql": "ok",
+    "faiss": "ok",
+    "graph": "error"
+  },
+  "reasoning": null,
+  "prediction": {
+    "verdict": "INVEST",
+    "conviction_score": "82",
+    "key_financials_cited": "$28.5M ARR, 142.0% YoY growth, 134.0% NDR, 3.8% annual logo churn, 36 months runway, 14.7x EV/ARR.",
+    "qualitative_signals": "Strong customer validation from enterprise CISOs regarding deterministic citation logs, a 68% reduction in hallucination rates across Fortune 100 banks, and strong ecosystem positioning despite minor pricing pressure.",
+    "graph_risk_or_edge": "[GRAPH_ERROR]",
+    "executive_rationale": "Alpha AI presents a compelling investment opportunity, demonstrating robust financial performance that outpaces sector averages in YoY growth and net dollar retention. The company's 36-month runway and clean audit status reflect disciplined capital management and operational maturity. Qualitative feedback confirms deep enterprise integration and technical differentiation in regulated verticals, further supported by potential strategic interest from major technology ecosystems. Although graph context is currently unavailable due to a connection error, the structured financials and qualitative signals collectively justify a high-conviction investment decision."
+  },
+  "judge_report": {
+    "passed": true,
+    "score_fraction": 1.0,
+    "parsed_verdict": "INVEST",
+    "parsed_score": 82,
+    "checks": {
+      "required_fields_present": true,
+      "valid_verdict_enum": true,
+      "valid_score_range": true,
+      "verdict_score_consistent": true,
+      "no_placeholders": true,
+      "rationale_min_length": true,
+      "no_banned_hype_words": true,
+      "financials_grounded": true,
+      "entity_mentioned": true,
+      "matches_expected_signal": true
+    },
+    "failures": []
+  }
+}

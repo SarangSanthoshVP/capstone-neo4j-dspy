@@ -1,0 +1,407 @@
+{
+  "student_model": "gemini/gemini-3.5-flash-lite",
+  "held_out_entities": [
+    "CortexShield AI",
+    "OrbitalPay Global",
+    "QuantaSim Aero",
+    "MirageMetrics AI",
+    "FinLedger Core",
+    "GridFlow Ops"
+  ],
+  "baseline_summary": {
+    "count": 6,
+    "judge_pass_count": 6,
+    "judge_pass_rate": 1.0,
+    "signal_accuracy": 1.0,
+    "avg_rule_score": 1.0,
+    "strict_format_rate": 1.0,
+    "hype_free_rate": 1.0,
+    "avg_latency_ms": 146.1
+  },
+  "compiled_summary": {
+    "count": 6,
+    "judge_pass_count": 6,
+    "judge_pass_rate": 1.0,
+    "signal_accuracy": 1.0,
+    "avg_rule_score": 1.0,
+    "strict_format_rate": 1.0,
+    "hype_free_rate": 1.0,
+    "avg_latency_ms": 4.5
+  },
+  "baseline_results": [
+    {
+      "entity": "CortexShield AI",
+      "expected_signal": "INVEST",
+      "latency_ms": 855.5,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "82",
+      "key_financials_cited": "ARR: $12.7M, YoY growth: 162.0%, Net margin: -11.0%, Monthly burn: $275K/mo ($3.30M annualized), Runway: 34 months, NDR: 135.0%, Logo churn: 2.9% annual, Valuation: $205.0M post-money (16.1x EV/ARR).",
+      "qualitative_signals": "CortexShield AI provides an inline LLM firewall with 99.6% recall against prompt-injection attacks at 9ms median latency. Fortune 500 CISOs view the middleware as mandatory for agent deployments, and win rates against legacy WAF vendors exceed 72%. Main risk factors include ongoing R&D overhead required to adapt red-team detectors to frequent frontier-model updates.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable).",
+      "executive_rationale": "CortexShield AI demonstrates exceptional financial and product-market metrics, with $12.7M ARR growing at 162% YoY, strong net retention of 135%, and a robust 34-month runway. Qualitative signals confirm strong enterprise demand, high win rates against legacy vendors, and critical positioning in LLM security. Although graph traversal is unavailable due to an engine connection error, the core financial profile and customer validation strongly support an investment. Therefore, we issue an INVEST verdict with a conviction score of 82.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 82,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "OrbitalPay Global",
+      "expected_signal": "PASS",
+      "latency_ms": 4.5,
+      "reasoning": "",
+      "verdict": "PASS",
+      "conviction_score": "15",
+      "key_financials_cited": "$10.4M ARR, 18.0% YoY growth, -63.0% net margin, $940K/mo burn ($11.28M annualized), 8 months runway, 87.0% NDR, 17.8% annual logo churn, 3 open compliance flags, 17.8x EV/ARR valuation.",
+      "qualitative_signals": "Unhedged FX exposure caused margin misses, a European payments regulator issued a temporary onboarding freeze for KYC remediation, and runway is critically low below eight months.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687.",
+      "executive_rationale": "OrbitalPay Global presents severe financial and operational risks, including a low runway of 8 months, high annual logo churn of 17.8%, and sluggish 18.0% YoY growth that severely lags peer averages. Furthermore, the company is burdened by unhedged FX exposure, negative 63.0% net margins, and an active regulatory consent order involving a temporary onboarding freeze in Europe. Given these compounding compliance flags and liquidity pressures, the investment committee recommends a definitive pass.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 15,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "QuantaSim Aero",
+      "expected_signal": "INVEST",
+      "latency_ms": 5.2,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "82",
+      "key_financials_cited": "ARR: $25.1M; YoY Growth: 116.0%; Net Margin: -13.0%; Monthly Burn: $430K/mo; Runway: 35 months; NDR: 130.0%; Annual Logo Churn: 2.2%; Valuation: $410.0M post-money (16.3x EV/ARR); Open compliance flags: 0.",
+      "qualitative_signals": "Physics-informed neural simulator reduces CFD turnaround time significantly while maintaining certified engineering tolerances, driving rapid expansion across aerospace and defense customers. ITAR compliance reviews extend sales cycles to 9\u201312 months, but renewal retention exceeds 97%.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687. Relationship and competitor graph traversal is unavailable.",
+      "executive_rationale": "QuantaSim Aero demonstrates robust financial performance with $25.1M in ARR growing at 116.0% YoY, a healthy 130.0% NDR, and an exceptional 35-month runway backed by $430K monthly burn. Qualitative signals confirm strong product-market fit within aerospace and defense OEMs, supported by a 40x speedup in CFD modeling and strong multi-year contract visibility. Although ITAR compliance extends sales cycles, retention remains high and compliance audits are clean. Due to the temporary Neo4j service outage, relationship-level graph data is unavailable, but the core fundamentals support an investment decision.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 82,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "MirageMetrics AI",
+      "expected_signal": "PASS",
+      "latency_ms": 3.7,
+      "reasoning": "",
+      "verdict": "PASS",
+      "conviction_score": "15",
+      "key_financials_cited": "ARR: $18.9M, YoY Growth: 148.0%, Runway: 32 months ($240K/mo burn), NDR: 128.0%, Logo Churn: 3.9%, Audit Status: Flagged (3 open compliance flags), Valuation: $290.0M post-money (15.3x EV/ARR).",
+      "qualitative_signals": "Severe qualitative risks including an unpatched tenant-isolation data breach leading to two lawsuits and an enterprise sales halt, alongside forensic findings indicating 38% of reported ARR originates from related-party reseller agreements with generous refund clauses and manipulated benchmark demos.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j database unreachable at bolt://localhost:7687.",
+      "executive_rationale": "MirageMetrics AI displays strong surface-level financial metrics, including $18.9M in ARR and 148.0% YoY growth, but these figures are heavily compromised by critical qualitative findings. Due diligence memos reveal active litigation over an unpatched data breach and forensic evidence that 38% of reported ARR depends on related-party reseller agreements. Coupled with open compliance flags and an enterprise sales halt, the investment risk profile is exceptionally high. Therefore, the committee recommends a definitive PASS.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 15,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "FinLedger Core",
+      "expected_signal": "INVEST",
+      "latency_ms": 4.4,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "82",
+      "key_financials_cited": "$26.4M ARR, 112.0% YoY growth, 2.0% net margin, 60 months runway ($0K/mo burn), 132.0% NDR, 2.5% annual logo churn, $370.0M post-money valuation.",
+      "qualitative_signals": "Bank CIOs praise zero unplanned downtime and immutable auditability, with 81% gross margins and successful tier-2 commercial bank migrations; US expansion state compliance may temper H1 margins.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687 (ServiceUnavailable).",
+      "executive_rationale": "FinLedger Core demonstrates exceptional financial performance with $26.4M ARR growing at 112% YoY, exceptional 132% NDR, low 2.5% logo churn, and achieved cash-flow breakeven with 60 months of runway. Qualitative reports confirm strong product reliability among tier-2 commercial bank clients, though US expansion will introduce regulatory onboarding friction. Despite the graph traversal engine being unreachable, the robust fundamentals and clean audit status support a compelling investment case.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 82,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "GridFlow Ops",
+      "expected_signal": "PASS",
+      "latency_ms": 3.5,
+      "reasoning": "",
+      "verdict": "PASS",
+      "conviction_score": "25",
+      "key_financials_cited": "$1.2M ARR, 17.0% YoY growth, -125.0% net margin, $3.72M annualized burn with 9 months runway, 85.0% NDR, 20.0% annual logo churn, 33.3x EV/ARR valuation, and 2 open compliance flags.",
+      "qualitative_signals": "Commercial weather vendor suspended data feeds due to unauthorized redistribution, forecast accuracy trails incumbents by 14% during storm events, and pilot farms have declined conversion.",
+      "graph_risk_or_edge": "[GRAPH_ERROR] Neo4j unreachable at bolt://localhost:7687; relationship data unavailable.",
+      "executive_rationale": "GridFlow Ops exhibits severe operational and financial distress, characterized by high valuation multiples (33.3x EV/ARR) coupled with an anemic 17.0% YoY growth rate and a critically short 9-month runway. Qualitative findings compound these concerns, including a suspended data feed from a commercial weather vendor due to unauthorized redistribution and forecast accuracy that trails incumbents by 14% during storm events. Furthermore, the company suffers from high annual logo churn (20.0%), low net retention (85.0%), and open compliance flags. Given these headwinds and the inability to verify graph relationships due to a graph engine error, an investment cannot be justified.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 25,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    }
+  ],
+  "compiled_results": [
+    {
+      "entity": "CortexShield AI",
+      "expected_signal": "INVEST",
+      "latency_ms": 4.2,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "88",
+      "key_financials_cited": "$12.7M ARR, 162.0% YoY growth, 135.0% NDR, 2.9% logo churn, 34 months runway, 16.1x EV/ARR.",
+      "qualitative_signals": "Inline LLM firewall with 99.6% recall against prompt injection; high demand from Fortune 500 CISOs; 72% win rates against legacy WAF vendors.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "CortexShield AI exhibits exceptional financial metrics that significantly outperform cybersecurity peer averages, including 162% YoY growth and a strong 135% net dollar retention rate. The qualitative findings reinforce this performance, with Fortune 500 CISOs validating the company's inline LLM firewall as critical middleware for enterprise agent deployments. Furthermore, the company maintains a healthy balance sheet with 34 months of runway and clean audit compliance. Despite the unavailability of graph relationship data due to a system error, the robust fundamentals and market positioning justify a high conviction investment.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 88,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "OrbitalPay Global",
+      "expected_signal": "PASS",
+      "latency_ms": 3.6,
+      "reasoning": "",
+      "verdict": "PASS",
+      "conviction_score": "15",
+      "key_financials_cited": "$10.4M ARR, 18.0% YoY growth, 87.0% NDR, 17.8% annual logo churn, 8 months runway, -63.0% net margin, 3 open compliance flags.",
+      "qualitative_signals": "Unhedged FX exposure causing margin misses, regulatory onboarding freeze in Europe pending KYC remediation, and an 8-month runway requiring an urgent bridge or down-round.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "OrbitalPay Global exhibits severe financial and regulatory distress, severely underperforming its FinTech peers across growth (18.0% vs. 105.8% sector average) and retention metrics. With an unsustainable 8-month runway, negative 63.0% net margins, and unhedged FX exposure leading to margin misses, the company faces high insolvency risk. Additionally, three open compliance flags and a European regulatory onboarding freeze create critical legal hurdles. Given these compound risks and lack of counter-balancing graph data, an investment verdict of PASS is mandatory.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 15,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "QuantaSim Aero",
+      "expected_signal": "INVEST",
+      "latency_ms": 6.2,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "84",
+      "key_financials_cited": "$25.1M ARR, 116.0% YoY growth, 130.0% NDR, 2.2% logo churn, 35 months runway, 16.3x EV/ARR.",
+      "qualitative_signals": "Physics-informed neural simulator accelerates CFD wing modeling 40x; multi-year defense and aerospace contracts provide strong revenue visibility; long 9-12 month sales cycles due to ITAR compliance.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "QuantaSim Aero exhibits exceptional fundamentals with $25.1M ARR growing at 116.0% YoY and an industry-leading net dollar retention rate of 130.0% paired with minimal logo churn (2.2%). The company benefits from a robust 35-month runway and high capital efficiency. Qualitative feedback highlights critical technical differentiation, reducing aerodynamic CFD turnaround times by 40x for aerospace OEMs, which locks in exceptionally high renewal rates despite long ITAR-driven sales cycles. Backed by top-tier investors like Founders Fund, Greylock, and Andreessen Horowitz, QuantaSim Aero represents a compelling investment opportunity in the enterprise AI space.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 84,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "MirageMetrics AI",
+      "expected_signal": "PASS",
+      "latency_ms": 4.3,
+      "reasoning": "",
+      "verdict": "PASS",
+      "conviction_score": "10",
+      "key_financials_cited": "$18.9M ARR, 148.0% YoY growth, 128.0% NDR, 3.9% annual logo churn, 32 months runway, -8.0% net margin.",
+      "qualitative_signals": "Severe governance and security issues, including an unpatched tenant-isolation data breach triggering two lawsuits and an enterprise sales halt, alongside forensic findings that 38% of reported ARR stems from related-party reseller agreements with generous refund clauses.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "Despite strong headline financials such as $18.9M ARR and 148% YoY growth, MirageMetrics AI presents critical, overriding compliance and fraud risks that preclude investment. Diligence revealed that 38% of reported ARR relies on related-party reseller agreements with refund clauses, pointing to manipulated revenue quality. Furthermore, an unpatched tenant-isolation data breach has resulted in active litigation and an immediate enterprise sales halt. These severe legal, security, and governance failures completely override the favorable structured financial metrics.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 10,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "FinLedger Core",
+      "expected_signal": "INVEST",
+      "latency_ms": 4.9,
+      "reasoning": "",
+      "verdict": "INVEST",
+      "conviction_score": "90",
+      "key_financials_cited": "$26.4M ARR, 112.0% YoY growth, 2.0% net margin, $0K/mo burn (cash-flow positive), 60 months runway, 132.0% NDR, 2.5% annual logo churn, 14.0x EV/ARR.",
+      "qualitative_signals": "Zero unplanned downtime over 28 months, strong immutable double-entry auditability, 81% gross margin, and successful tier-2 commercial bank migrations across Europe.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "FinLedger Core exhibits exceptional financial and operational metrics, outperforming sector averages in YoY growth (112.0% vs 82.2%) and net retention (132.0% vs 105.8%) while maintaining cash-flow positivity and an extensive 60-month runway. Customer validation confirms high reliability with zero unplanned downtime and robust core banking replacement capabilities across tier-2 commercial banks. Although US state compliance onboarding may temporarily affect H1 margins, the company's clean audit status, tier-1 backing from Index Ventures and Benchmark, and strong gross margins support a high-conviction investment.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "INVEST",
+        "parsed_score": 90,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    },
+    {
+      "entity": "GridFlow Ops",
+      "expected_signal": "PASS",
+      "latency_ms": 3.9,
+      "reasoning": "**Investment Review: GridFlow Ops Evaluation**\n\nLooking closely at GridFlow Ops, my assessment leads me to issue a **PASS** with a conviction score of **15**. \n\nFrom a financial standpoint, the metrics are deeply concerning. The company generates $1.2M ARR with an anemic 17.0% YoY growth rate\u2014falling drastically short of the 83.7% peer average. Capital efficiency is non-existent, evidenced by a -125.0% net margin and a $310K monthly burn that leaves them with just 9 months of runway. Furthermore, retention is failing; their Net Dollar Retention sits at 85.0% against a peer average of 109%, while annual logo churn is dangerously high at 20.0% (compared to the 9.1% benchmark). \n\nOperationally and legally, the risks are compounded. Qualitative signals indicate that a primary weather vendor has suspended their data feeds due to an API licensing breach involving unauthorized redistribution. Compounding this existential product threat, their core predictive model's forecast accuracy trails incumbents by 14% during critical storm events, leading to declining pilot conversions. Additionally, my structural analysis was impaired by a [GRAPH_ERROR] rendering Neo4j unreachable, leaving hidden dependency risks unmitigated alongside two open compliance flags. \n\nGiven the combination of collapsing unit economics, broken vendor relationships, and a severe technology deficit against incumbents, this seed-stage ClimateTech opportunity fails to meet our investment criteria.\n\n",
+      "verdict": "PASS",
+      "conviction_score": "15",
+      "key_financials_cited": "$1.2M ARR, 17.0% YoY growth, 85.0% NDR, 20.0% annual logo churn, 9 months runway, -125.0% net margin.",
+      "qualitative_signals": "Commercial weather vendor suspended data feeds due to unauthorized redistribution; forecast accuracy trails incumbents by 14% during storm events.",
+      "graph_risk_or_edge": "[GRAPH_ERROR]",
+      "executive_rationale": "GridFlow Ops exhibits severe underperformance across all financial and operational metrics compared to its ClimateTech seed peers. With YoY growth at 17.0% versus an 83.7% peer average, high logo churn at 20.0%, and a precarious 9-month runway coupled with a -125.0% net margin, the company lacks capital efficiency and market traction. Furthermore, qualitative insights highlight a commercial data suspension from a key weather vendor and inferior forecast accuracy relative to utility software incumbents. Given these compounding product, compliance, and financial risks, an investment is not warranted.",
+      "judge": {
+        "passed": true,
+        "score_fraction": 1.0,
+        "parsed_verdict": "PASS",
+        "parsed_score": 15,
+        "checks": {
+          "required_fields_present": true,
+          "valid_verdict_enum": true,
+          "valid_score_range": true,
+          "verdict_score_consistent": true,
+          "no_placeholders": true,
+          "rationale_min_length": true,
+          "no_banned_hype_words": true,
+          "financials_grounded": true,
+          "entity_mentioned": true,
+          "matches_expected_signal": true
+        },
+        "failures": []
+      }
+    }
+  ]
+}
